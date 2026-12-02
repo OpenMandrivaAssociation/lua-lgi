@@ -5,10 +5,10 @@
 Summary:	Dynamic Lua binding to GObject libraries using GObject-Introspection
 Name:		lua-lgi
 Version:	0.9.2
-Release:	4
+Release:	5
 License:	MIT
 Group:		Development/Other
-Url:		https://www.tecgraf.puc-rio.br/~diego/professional/luasocket/
+Url:		https://github.com/lgi-devs/lgi
 Source0:	https://github.com/pavouk/lgi/archive/%{version}/lgi-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:	pkgconfig(lua)
