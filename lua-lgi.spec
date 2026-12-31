@@ -1,11 +1,11 @@
 %global debug_package %{nil}
-%define lua_version 5.4
+%define lua_version 5.5
 %define _disable_lto 1
 
 Summary:	Dynamic Lua binding to GObject libraries using GObject-Introspection
 Name:		lua-lgi
 Version:	0.9.2
-Release:	5
+Release:	6
 License:	MIT
 Group:		Development/Other
 Url:		https://github.com/lgi-devs/lgi
