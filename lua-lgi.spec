@@ -5,7 +5,7 @@
 Summary:	Dynamic Lua binding to GObject libraries using GObject-Introspection
 Name:		lua-lgi
 Version:	0.9.2
-Release:	6
+Release:	7
 License:	MIT
 Group:		Development/Other
 Url:		https://github.com/lgi-devs/lgi
@@ -18,6 +18,7 @@ BuildRequires:  pkgconfig(libffi)
 
 %patchlist
 https://github.com/lgi-devs/lgi/commit/5cfd42c386d3adae6d211fbb4011179c3c141b04.patch
+https://github.com/lgi-devs/lgi/commit/1953ef7f9178671c4ef878ecf2482da6eb493251.patch
 
 %description
 LGI is gobject-introspection based dynamic Lua binding to GObject based
